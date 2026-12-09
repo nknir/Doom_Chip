@@ -147,7 +147,7 @@ The repository contains two main folders:
 | `Nexys_4_DDR_Arcade.xdc` | Defines board pin assignments and clock constraints. |
 | `build.tcl` | Builds the bitstream using Vivado. |
 | `tb_*.sv` | Testbenches for hardware simulation. |
-| `tools/monitor_uart.py` | Diagnostic utility for inspecting serial controls. |
+
 
 ### Python Files
 
