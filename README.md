@@ -13,9 +13,10 @@ Doom, Geometry Dash, and Tetris.
 
 ## Project Demo Video
 
-## TODO: Insert the project demo video link here.
-Title:
-Description:
+## TODO: 
+Link: https://www.youtube.com/watch?v=lg7_im1bd3o&t=2s
+Title: Gaming Gaunlet
+Description: EC311 Gaming Gaunlet
 
 ## Project Overview
 
